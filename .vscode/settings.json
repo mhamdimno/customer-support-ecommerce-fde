@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "/opt/homebrew/Caskroom/miniforge/base/envs/project/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": ["."],
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}

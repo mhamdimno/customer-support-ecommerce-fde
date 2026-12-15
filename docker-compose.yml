@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: customer-support-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: customer_support
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d customer_support"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Qdrant is expected to already be running at http://localhost:6333
+  # (the app reuses the shared instance). Uncomment below to run one here instead,
+  # but change the host ports if 6333/6334 are already taken.
+  # qdrant:
+  #   image: qdrant/qdrant:latest
+  #   container_name: customer-support-qdrant
+  #   restart: unless-stopped
+  #   ports:
+  #     - "6333:6333"
+  #     - "6334:6334"
+  #   volumes:
+  #     - qdrant_data:/qdrant/storage
+
+volumes:
+  postgres_data:
+  # qdrant_data:
