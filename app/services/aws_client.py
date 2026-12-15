@@ -11,7 +11,7 @@ _PLACEHOLDERS = {"", "your-access-key", "your-secret-key", "optional-session-tok
 
 
 def clean_credential(value: str | None) -> str | None:
-    """Return ``None`` for empty or sample/placeholder credential values."""
+    """Return ``Nonee`` for empty or sample/placeholder credential values."""
     if not value or value in _PLACEHOLDERS:
         return None
     return value

@@ -17,7 +17,7 @@ from app.agents.workflow import build
 
 
 BASE = Path(__file__).parent
-app = FastAPI(title='Enterprise Multi-Agent Support')
+app = FastAPI(title='Ridha — Nakhla Retail Customer Support')
 app.mount('/static', StaticFiles(directory=BASE/'static'), name='static')
 templates = Jinja2Templates(directory=BASE/'templates')
 workflow = None

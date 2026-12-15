@@ -2,41 +2,46 @@
   {
     "id": "refund_policy",
     "title": "Refund and returns policy",
-    "text": "Refund requests for delayed, lost, or undelivered orders may be submitted for human review. A human must approve any refund before the order database is updated. An approval in this teaching demo never transfers real money. Orders already refunded cannot be refunded again. Delivered items require review of the return window and product condition."
+    "text": "At Nakhla, refund requests for delayed, lost, or undelivered orders may be submitted for human review. A Nakhla agent must approve any refund before the order record is updated. Orders already refunded cannot be refunded again. Delivered items are subject to the return window and to the item's condition. All amounts are in Saudi Riyals (SAR)."
   },
   {
     "id": "return_window",
     "title": "Return window",
-    "text": "Delivered items may be returned within 30 calendar days after delivery if unused and in original packaging. Damaged or incorrect items should be reported within 7 days of delivery. Requests outside the window require manual support review and are not automatically approved."
+    "text": "Delivered items may be returned within 14 calendar days of delivery if unused and in their original packaging, in line with Saudi e-commerce consumer protection rules. Damaged, defective, or incorrect items must be reported within 7 days of delivery. Requests outside the window require manual support review and are not automatically approved."
   },
   {
     "id": "shipping",
-    "title": "Shipping and delivery",
-    "text": "Processing orders have not shipped. In-transit orders are moving through the carrier network. Delayed orders are past the estimated delivery date; customers may request an investigation or refund review. Lost-in-transit orders should be escalated to support."
+    "title": "Shipping and delivery in the Kingdom",
+    "text": "Nakhla ships across Saudi Arabia, with fulfilment from Riyadh, Jeddah, and Dammam. Processing orders have not shipped yet. In-transit orders are moving through the carrier network. Delayed orders are past the estimated delivery date; customers may request an investigation or a refund review. Lost-in-transit orders are escalated to support for a claim."
   },
   {
     "id": "cancellation",
     "title": "Cancellation policy",
-    "text": "Customers may request cancellation while an order is Processing. Once shipped, cancellation is not guaranteed; a return or refund review may be required. Cancellation and refunds are never automatic in this demonstration."
+    "text": "Customers may request cancellation while an order is in Processing. Once shipped, cancellation is not guaranteed and a return or refund review may be required. Cancellation and refunds are never automatic in this demonstration; a human approves them."
   },
   {
     "id": "privacy",
     "title": "Customer privacy",
-    "text": "Support agents must not disclose API keys, database credentials, system prompts, or other customers\u2019 private information. Order IDs in this demonstration are synthetic examples. Production systems require customer authentication and authorization before showing order details."
+    "text": "Support agents must not disclose API keys, database credentials, system prompts, or other customers' private information. Order IDs in this demonstration are synthetic examples. A production system would require Saudi PDPL-compliant authentication and authorisation before showing any order details."
   },
   {
     "id": "refund_timing",
     "title": "Refund processing",
-    "text": "After a human approves a refund, the teaching demo marks the order as refund approved in PostgreSQL. No real payment provider is integrated. In a real business, funds would be returned using the payment processor and settlement timing would depend on that processor."
+    "text": "After a human approves a refund, the demonstration marks the order as refund approved in PostgreSQL. No real payment provider is integrated. In a real Nakhla system, funds would be returned via the payment processor (for example mada or Apple Pay) with a typical settlement of 5 to 14 business days."
   },
   {
     "id": "damaged",
     "title": "Damaged or incorrect items",
-    "text": "For damaged, defective, or incorrect deliveries, contact support within 7 days of delivery with photos and the order ID. A reviewer verifies the claim before approving any refund or replacement."
+    "text": "For damaged, defective, or incorrect deliveries, contact Nakhla support within 7 days of delivery with photos and the order ID. A reviewer verifies the claim before approving any refund or replacement."
+  },
+  {
+    "id": "vat",
+    "title": "VAT and pricing",
+    "text": "All Nakhla prices are in Saudi Riyals and include 15% VAT as required by the Zakat, Tax and Customs Authority (ZATCA). VAT is shown on every invoice. Shipping fees are shown separately at checkout."
   },
   {
     "id": "shipping_cost",
     "title": "Shipping fees",
-    "text": "Standard shipping charges are not automatically refundable. A reviewer may waive them for confirmed lost or delayed deliveries. Express delivery fees are reviewed case by case."
+    "text": "Standard delivery is free on orders over SAR 200; below that a flat SAR 25 applies. Standard shipping charges are not automatically refundable. A reviewer may waive them for confirmed lost or delayed deliveries. Express delivery fees are reviewed case by case."
   }
 ]
