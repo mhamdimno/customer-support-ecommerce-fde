@@ -112,6 +112,7 @@ def embed_model():
 
 
 def _as_text(content) -> str:
+    print(f"DEBUG: _as_text received content of type {type(content)}")
     if isinstance(content, str):
         return content
     if isinstance(content, list):  # multimodal content blocks
